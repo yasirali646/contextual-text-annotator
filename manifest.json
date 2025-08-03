@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Text Formatter Extension",
+  "name": "AI-Powered Text Annotation & Sticky Notes Chrome Extension",
   "version": "1.1",
-  "description": "Highlight, underline or strikethrough text using shortcuts or context menu.",
+  "description": "A powerful Chrome extension for smart text annotation. Highlight, underline, strikethrough, add sticky notes, bookmarks, and get contextual word meanings with keyboard shortcuts. Enhance your reading, research, and learning workflow directly in the browser.",
   "permissions": ["scripting", "contextMenus", "activeTab"],
   "host_permissions": ["<all_urls>"],
   "background": {
